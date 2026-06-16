@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import Gallery from "./components/Gallery";
 import CampusTour from "./sections/CampusTour";
 import CampusLife from "./sections/CampusLife";
@@ -93,6 +94,8 @@ function App() {
       <ThemeToggle />
 
       <Footer />
+
+      <Analytics />
 
     </PageLoader>
   );
