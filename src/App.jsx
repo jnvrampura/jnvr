@@ -29,6 +29,7 @@ import CampusShowcase from "./sections/CampusShowcase";
 import ParallaxSection from "./sections/ParallaxSection";
 import SupportCommunity from "./sections/SupportCommunity";
 import FunFacts from "./sections/FunFacts";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   return (
@@ -93,6 +94,8 @@ function App() {
       <ThemeToggle />
 
       <Footer />
+
+      <SpeedInsights />
 
     </PageLoader>
   );
